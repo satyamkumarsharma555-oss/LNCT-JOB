@@ -1,0 +1,175 @@
+/* Design Tokens for LMT JOBS — Deep Navy, Crisp White, Vibrant Teal (Light & Dark Themes) */
+
+:root {
+  /* Core Brand Palette (constant across themes) */
+  --navy-950: #061326;
+  --navy-900: #0b1f3a;
+  --navy-800: #122b4d;
+  --navy-700: #1a3a63;
+  --navy-600: #254d80;
+
+  --teal-700: #0f766e;
+  --teal-600: #0d9488;
+  --teal-500: #14b8a6;
+  --teal-400: #2dd4bf;
+  --teal-100: #ccfbf1;
+  --teal-50: #ecfefc;
+  --teal-accent-text: #0f766e;
+
+  /* Light Surfaces & Typography */
+  --white: #ffffff;
+  --text-on-dark: #ffffff;
+  --surface: #ffffff;
+  --surface-navbar: rgba(255, 255, 255, 0.96);
+  --bg-page: #f4f7fb;
+  --bg-subtle: #edf2f8;
+  --border-light: #e2e8f2;
+  --border-strong: #c8d4e6;
+  --text-heading: #0b1f3a;
+  --text-main: #0b1f3a;
+  --text-secondary: #3e526d;
+  --text-muted: #647892;
+
+  /* Navy Badge Tokens */
+  --badge-navy-bg: #eaf0f8;
+  --badge-navy-text: #122b4d;
+  --badge-navy-border: #d2dfef;
+
+  /* Semantic Status Colors */
+  --success-bg: #ecfdf5;
+  --success-text: #047857;
+  --success-border: #a7f3d0;
+
+  --warning-bg: #fffbeb;
+  --warning-text: #b45309;
+  --warning-border: #fde68a;
+
+  --danger-bg: #fef2f2;
+  --danger-text: #b91c1c;
+  --danger-border: #fecaca;
+
+  --info-bg: #eff6ff;
+  --info-text: #1d4ed8;
+  --info-border: #bfdbfe;
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(11, 31, 58, 0.05);
+  --shadow-sm: 0 2px 8px rgba(11, 31, 58, 0.06);
+  --shadow-md: 0 8px 24px rgba(11, 31, 58, 0.09);
+  --shadow-lg: 0 20px 44px rgba(6, 19, 38, 0.18);
+
+  /* Layout */
+  --container-max: 1220px;
+  --nav-height: 68px;
+  --transition: 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Dark Theme — Obsidian Navy & Vibrant Teal */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --surface: #0f2340;
+  --surface-navbar: rgba(7, 20, 39, 0.94);
+  --bg-page: #061326;
+  --bg-subtle: #163056;
+  --border-light: #1e3b64;
+  --border-strong: #2e5283;
+  --text-heading: #f1f6fd;
+  --text-main: #e6eef9;
+  --text-secondary: #b7cae2;
+  --text-muted: #88a4c7;
+
+  --teal-50: rgba(20, 184, 166, 0.14);
+  --teal-100: rgba(45, 212, 191, 0.28);
+  --teal-accent-text: #5eead4;
+
+  --badge-navy-bg: #18345c;
+  --badge-navy-text: #d3e4fb;
+  --badge-navy-border: #2b4d7e;
+
+  --success-bg: rgba(16, 185, 129, 0.15);
+  --success-text: #6ee7b7;
+  --success-border: rgba(52, 211, 153, 0.35);
+
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-text: #fcd34d;
+  --warning-border: rgba(251, 191, 36, 0.35);
+
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --danger-text: #fca5a5;
+  --danger-border: rgba(248, 113, 113, 0.35);
+
+  --info-bg: rgba(59, 130, 246, 0.16);
+  --info-text: #93c5fd;
+  --info-border: rgba(96, 165, 250, 0.35);
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.32);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.62);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  line-height: 1.55;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

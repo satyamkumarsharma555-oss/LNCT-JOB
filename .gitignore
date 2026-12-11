@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+data/.secret_key
+data/*.db
+.env
+.DS_Store
+Thumbs.db
